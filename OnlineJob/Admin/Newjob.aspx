@@ -102,6 +102,7 @@ background-size:cover; background-attachment:fixed;">
                     <asp:ListItem>Part Time</asp:ListItem>
                     <asp:ListItem>Remote</asp:ListItem>
                     <asp:ListItem>Freelance</asp:ListItem>
+                    <asp:ListItem>Programmer</asp:ListItem>
                 </asp:DropDownList>
 
                 <asp:RequiredFieldValidator runat="server"
